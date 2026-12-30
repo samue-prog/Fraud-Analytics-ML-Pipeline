@@ -10,10 +10,10 @@ An end-to-end Python pipeline for **retail-banking fraud detection, leak-free be
 
 1. **Data Loading & Dirty-File Remediation (`Sections 2–3`):**
    - Loads **100,000 clean transactions** (`transactions_clean.csv`, 19 columns) spanning `2015-12-19` to `2026-11-30`, with a **2.00% fraud rate** (**2,000** fraud transactions) and **KES 70,987,888** in fraud value out of **KES 450,942,969** total (**15.7%** of transaction value).
-   - Cleans `transactions_dirty.csv` with documented deterministic rules (`100,375` $\to$ `100,000` rows), eliminating all **`1,839` data-quality issues**: `375` duplicate `transaction_id`s, `375` inconsistent locations, `311` >50x amount spikes, `216` inconsistent channels, `187` negative amounts, and `375` missing values across amount, location, and device type.
+   - Cleans `transactions_dirty.csv` with documented deterministic rules (`100,375` -> `100,000` rows), eliminating all **`1,839` data-quality issues**: `375` duplicate `transaction_id`s, `375` inconsistent locations, `311` >50x amount spikes, `216` inconsistent channels, `187` negative amounts, and `375` missing values across amount, location, and device type.
 
 2. **Exploratory Analysis & Effect-Size Testing (`Sections 4–5`):**
-   - Profiles fraud rates with **95% Wilson confidence intervals** across channels, transaction types, merchant categories, locations, hour $\times$ day-of-week heatmaps, monthly trends, customer spend baselines, behavioural signals, and six fraud typologies.
+   - Profiles fraud rates with **95% Wilson confidence intervals** across channels, transaction types, merchant categories, locations, hour x day-of-week heatmaps, monthly trends, customer spend baselines, behavioural signals, and six fraud typologies.
    - Ranks feature associations by **effect size** (**Cramér's V** for categorical variables and **Mann-Whitney U rank effect** `|P(fraud>legit) - 0.5| × 2` for numeric variables) rather than p-values, which become trivially small at `n = 100,000`.
 
 3. **Leak-Free Feature Engineering, Calibration & Cost Thresholding (`Sections 6–7`):**
@@ -57,7 +57,123 @@ An end-to-end Python pipeline for **retail-banking fraud detection, leak-free be
 | **Card Skimming (ATM/POS)** | 61 | 55 | 90.2% | 97.8% |
 
 ### Example Generated Alert Reason Codes (STR / EDD Routing)
-```text
-TXN_0099614 | KES 11,475  | score 1.000 | international location; amount 4.8x customer average; 2779 km from home; high-risk merchant (Travel); night-time
-TXN_0099441 | KES 22,149  | score 1.000 | 3 failed auth attempts; new device; amount 4.0x customer average; high-risk merchant (Crypto/Forex)
-TXN_0091477 | KES 243,220 | score 1.000 | amount 803.1x customer average; account under 30 days old
+
+    TXN_0099614 | KES 11,475  | score 1.000 | international location; amount 4.8x customer average; 2779 km from home; high-risk merchant (Travel); night-time
+    TXN_0099441 | KES 22,149  | score 1.000 | 3 failed auth attempts; new device; amount 4.0x customer average; high-risk merchant (Crypto/Forex)
+    TXN_0091477 | KES 243,220 | score 1.000 | amount 803.1x customer average; account under 30 days old
+
+---
+
+## Project Charts (All 24 Visuals)
+
+### 1. Data Cleaning (`transactions_dirty.csv`)
+![Data-quality issues found and fixed in transactions_dirty.csv](charts/02_data_cleaning_before_after.png)
+
+### 2. Exploratory Data Analysis (12 Charts)
+
+| Fraud Rate by Channel | Fraud Rate by Transaction Type |
+| :---: | :---: |
+| ![Fraud rate by channel](charts/01_fraud_rate_by_channel.png) | ![Fraud rate by transaction type](charts/02_fraud_rate_by_type.png) |
+
+| Fraud Rate by Merchant Category | Fraud Rate by Location |
+| :---: | :---: |
+| ![Fraud rate by merchant category](charts/03_fraud_rate_by_merchant.png) | ![Fraud rate by location](charts/04_fraud_rate_by_location.png) |
+
+| Fraud Heatmap (Hour x Day of Week) | Monthly Volume & Fraud Rate |
+| :---: | :---: |
+| ![Fraud rate by hour and day of week](charts/05_fraud_heatmap_hour_dow.png) | ![Monthly transaction volume and fraud rate](charts/06_monthly_trend.png) |
+
+| Amount Distribution (Log Scale) | Spend Spike vs. Customer Baseline |
+| :---: | :---: |
+| ![Amount distribution legitimate vs fraud](charts/07_amount_distribution.png) | ![Spend spike vs customer baseline](charts/08_amount_ratio_distribution.png) |
+
+| Behavioural Risk Signals | Distance from Home vs. Amount |
+| :---: | :---: |
+| ![Behavioural risk signals](charts/09_behavioural_signals.png) | ![Distance vs amount](charts/10_distance_vs_amount.png) |
+
+| Fraud Count vs. Value by Typology | Fraud Loss Concentration (Pareto) |
+| :---: | :---: |
+| ![Typology count vs value](charts/11_typology_count_vs_value.png) | ![Concentration of fraud losses across customers](charts/12_fraud_value_concentration.png) |
+
+### 3. Statistical Feature Association (Effect Size)
+![Feature association with fraud](charts/13_feature_effect_sizes.png)
+
+### 4. Modelling, Calibration & Cost-Sensitive Thresholding (7 Charts)
+
+| ROC & Precision-Recall Curves | Calibration (Reliability) Curve |
+| :---: | :---: |
+| ![ROC and PR curves](charts/14_roc_pr_curves.png) | ![Calibration reliability curve](charts/15_calibration_curve.png) |
+
+| Cumulative Gains & Lift (HistGB) | Score Distribution by Class |
+| :---: | :---: |
+| ![Cumulative gains and lift](charts/16_gains_and_lift.png) | ![Score distribution by class](charts/17_score_distribution.png) |
+
+| Cost Curve & Optimal Threshold (`0.0597`) | Confusion Matrix at Optimal Threshold |
+| :---: | :---: |
+| ![Cost curve threshold](charts/18_cost_curve_threshold.png) | ![Confusion matrix](charts/19_confusion_matrix.png) |
+
+![Fraud value captured vs alert rate: rules vs models](charts/20_value_captured_vs_alert_rate.png)
+
+### 5. Explainability & Typology Recall (2 Charts)
+
+| Permutation Importance (Top 15 Features) | Recall by Fraud Typology |
+| :---: | :---: |
+| ![Permutation importance](charts/21_permutation_importance.png) | ![Recall by fraud typology](charts/23_recall_by_typology.png) |
+
+### 6. Geographic Fairness Audit
+![False positive rate and alert rate by location](charts/24_fairness_by_location.png)
+
+---
+
+## Repository Structure
+
+    ├── generate_fraud_data.py                 # Generates synthetic clean/dirty CSVs & locations_dim.csv
+    ├── fraud_analysis_notebook.ipynb          # End-to-end cleaning, EDA, modelling, explainability & fairness
+    ├── charts/                                # 24 PNG charts + summary CSVs & analysis_summary.txt
+    │   ├── 01_fraud_rate_by_channel.png
+    │   ├── ...
+    │   ├── 24_fairness_by_location.png
+    │   ├── data_cleaning_summary.csv
+    │   ├── stat_tests_summary.csv
+    │   ├── model_metrics.csv
+    │   ├── permutation_importance.csv
+    │   ├── recall_by_typology.csv
+    │   ├── top_alerts_with_reason_codes.csv
+    │   ├── fairness_by_location.csv
+    │   ├── fairness_by_region.csv
+    │   └── analysis_summary.txt
+    ├── requirements.txt
+    └── README.md
+
+---
+
+## Getting Started
+
+    # 1. Clone the repository
+    git clone https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
+    cd YOUR_REPO_NAME
+
+    # 2. Install dependencies
+    pip install -r requirements.txt
+
+    # 3. Generate the synthetic datasets (once)
+    python generate_fraud_data.py
+
+    # 4. Run fraud_analysis_notebook.ipynb top to bottom
+    # (Set DATA_DIR = Path(".") in Cell 1 if running from the repository root)
+
+---
+
+## Governance, Ethics & Roadmap
+
+* **Human-in-the-Loop:** The model and plain-English reason codes are strictly advisory for analyst triage and STR/EDD routing—they never autonomously freeze accounts or submit regulatory filings.
+* **Regulatory & Fairness Awareness:** Designed with awareness of Kenya's **Data Protection Act, 2019** and AML/CFT monitoring obligations. Location-level FPR auditing (`1.25x` benchmark) flagged **Kisumu** (`1.44x`) and **Eldoret** (`1.26x`) for bias/proxy investigation prior to any production use.
+* **Planned Enhancements:**
+  1. Re-run the end-to-end pipeline on live labelled bank transaction data.
+  2. Add per-transaction **SHAP** local explanations and automated feature/score drift monitoring.
+  3. Test threshold sensitivity across varying analyst investigation costs (beyond the illustrative `KES 500`/alert).
+  4. Connect the star-schema outputs and alert tables to a **Power BI** transaction monitoring dashboard.
+
+---
+
+**Author:** Moturi Samwel Mauti, CFE | Financial Crime & Fraud Analytics Specialist | Nairobi, Kenya
