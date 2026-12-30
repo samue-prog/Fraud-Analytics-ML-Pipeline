@@ -1,0 +1,7 @@
+fraud_typology,fraud_tx,caught,recall,value_caught_pct
+Account Takeover,68.0,68.0,1.0,1.0
+CNP E-commerce Fraud,80.0,80.0,1.0,1.0
+Card Skimming (ATM/POS),52.0,52.0,1.0,1.0
+Card Testing / Velocity,71.0,71.0,1.0,1.0
+Impossible Travel,42.0,42.0,1.0,1.0
+Mule / Syndicate,59.0,59.0,1.0,1.0

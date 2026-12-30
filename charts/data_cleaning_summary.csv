@@ -1,0 +1,9 @@
+,before,after
+Duplicate transaction_id,375,0
+Missing amount,125,0
+Missing location,125,0
+Missing device_type,125,0
+Negative amount,187,0
+Amount spike (>50x customer median),570,0
+Channel text inconsistent,216,0
+Location text inconsistent,375,0

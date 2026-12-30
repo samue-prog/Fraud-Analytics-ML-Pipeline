@@ -1,0 +1,301 @@
+transaction_id,customer_id,transaction_datetime,channel,location,amount,score,fraud_flag,reason_codes
+TXN_0099965,CUST_06442,2026-11-30 15:11:21,Card Not Present,London,7274.06,1.0,1,international location; amount 10.4x customer average; 7329 km from home; high-risk merchant (Crypto/Forex)
+TXN_0090769,CUST_00679,2026-09-01 01:10:49,Mobile App,Nairobi,5045.76,1.0,1,2 failed auth attempts; new device; amount 8.2x customer average; 543 km from home; night-time
+TXN_0090776,CUST_07200,2026-09-01 03:17:17,Mobile App,Nakuru,54284.14,1.0,1,2 failed auth attempts; new device; amount 15.7x customer average; high-risk merchant (Crypto/Forex); night-time
+TXN_0090787,CUST_05549,2026-09-01 07:14:18,Internet Banking,Nakuru,232894.67,1.0,1,new device; amount 633.6x customer average; account under 30 days old; 306 km from home
+TXN_0090798,CUST_06522,2026-09-01 09:28:35,Mobile App,Mombasa,237261.94,1.0,1,amount 270.9x customer average; account under 30 days old
+TXN_0090816,CUST_07136,2026-09-01 13:28:14,ATM,Nakuru,11972.9,1.0,1,amount 5.6x customer average; 743 km from home
+TXN_0090829,CUST_06242,2026-09-01 16:41:15,Mobile App,Nairobi,203890.8,1.0,1,amount 187.7x customer average; account under 30 days old; high-risk merchant (Crypto/Forex)
+TXN_0090844,CUST_02862,2026-09-01 21:38:12,Mobile App,Kisumu,195545.45,1.0,1,amount 681.2x customer average; account under 30 days old; 315 km from home; high-risk merchant (Crypto/Forex)
+TXN_0090859,CUST_05626,2026-09-02 02:12:41,Card Not Present,Nakuru,3790.16,1.0,1,amount 6.1x customer average; 320 km from home; high-risk merchant (Electronics); night-time
+TXN_0090860,CUST_06636,2026-09-02 02:13:51,Card Not Present,Johannes,9347.34,1.0,1,international location; amount 11.2x customer average; 8075 km from home; high-risk merchant (Electronics); night-time
+TXN_0090868,CUST_01665,2026-09-02 03:32:03,Internet Banking,Naivasha,35604.1,1.0,1,2 failed auth attempts; new device; amount 6.7x customer average; high-risk merchant (Crypto/Forex); night-time
+TXN_0090995,CUST_02547,2026-09-03 08:12:24,Internet Banking,Garissa,15104.63,1.0,1,2 failed auth attempts; new device; amount 15.1x customer average
+TXN_0099657,CUST_06802,2026-11-27 14:02:28,ATM,Nakuru,23287.33,1.0,1,amount 5.4x customer average; 732 km from home
+TXN_0099656,CUST_00656,2026-11-27 14:02:22,Internet Banking,Nairobi,13856.8,1.0,1,2 failed auth attempts; new device; amount 11.8x customer average; high-risk merchant (Electronics)
+TXN_0099628,CUST_00330,2026-11-27 09:13:16,Card Not Present,Kampala,2907.43,1.0,1,international location; amount 5.9x customer average; 5585 km from home; high-risk merchant (Crypto/Forex)
+TXN_0099619,CUST_00863,2026-11-27 07:59:04,Card Not Present,Thika,3186.27,1.0,1,amount 3.3x customer average; high-risk merchant (Crypto/Forex)
+TXN_0099572,CUST_03030,2026-11-26 20:04:49,Mobile App,Mombasa,5783.41,1.0,1,3 failed auth attempts; new device; amount 15.0x customer average; 421 km from home; high-risk merchant (Electronics)
+TXN_0099530,CUST_02584,2026-11-26 13:02:22,Mobile App,Nairobi,176487.36,1.0,1,amount 303.8x customer average; account under 30 days old; 335 km from home; high-risk merchant (Crypto/Forex)
+TXN_0099513,CUST_06818,2026-11-26 07:51:07,Card Not Present,Nairobi,2769.39,1.0,1,amount 4.2x customer average; 393 km from home; high-risk merchant (Crypto/Forex)
+TXN_0099454,CUST_06030,2026-11-25 14:42:20,Card Not Present,Mumbai,12780.16,1.0,1,international location; amount 11.3x customer average; 8466 km from home; high-risk merchant (Betting/Gaming)
+TXN_0099436,CUST_01607,2026-11-25 10:35:54,Card Not Present,Lagos,1927.53,1.0,1,international location; amount 3.8x customer average; 6076 km from home; high-risk merchant (Crypto/Forex)
+TXN_0099421,CUST_01838,2026-11-25 07:22:06,Card Not Present,London,23144.77,1.0,1,international location; amount 12.4x customer average; 2376 km from home; high-risk merchant (Betting/Gaming)
+TXN_0099406,CUST_00424,2026-11-25 02:51:00,Card Not Present,London,4097.35,1.0,1,international location; amount 4.8x customer average; 8900 km from home; high-risk merchant (Electronics); night-time
+TXN_0099368,CUST_02704,2026-11-24 18:25:20,POS,Thika,2690.21,1.0,1,high-risk merchant (Electronics)
+TXN_0099361,CUST_06060,2026-11-24 16:25:54,Internet Banking,Machakos,7261.04,1.0,1,2 failed auth attempts; new device; amount 10.4x customer average; 459 km from home; high-risk merchant (Crypto/Forex)
+TXN_0099351,CUST_05007,2026-11-24 13:12:43,POS,Thika,5311.43,1.0,1,amount 3.6x customer average; 424 km from home; high-risk merchant (Electronics)
+TXN_0099340,CUST_05166,2026-11-24 10:41:52,POS,London,7360.58,1.0,1,international location; amount 4.7x customer average; 2465 km from home; high-risk merchant (Crypto/Forex)
+TXN_0091537,CUST_04537,2026-09-08 18:11:45,Card Not Present,Nakuru,11977.99,1.0,1,amount 8.9x customer average; high-risk merchant (Electronics)
+TXN_0091508,CUST_05066,2026-09-08 10:35:45,Mobile App,Kisumu,224688.52,1.0,1,amount 164.4x customer average; account under 30 days old; high-risk merchant (Crypto/Forex)
+TXN_0091503,CUST_02815,2026-09-08 08:55:08,ATM,Nairobi,6511.89,1.0,1,amount 5.6x customer average; 322 km from home
+TXN_0091486,CUST_06596,2026-09-08 05:43:28,ATM,London,12755.65,1.0,1,international location; amount 10.6x customer average; 7716 km from home
+TXN_0091417,CUST_02609,2026-09-07 13:50:43,Card Not Present,Lagos,13865.96,1.0,1,international location; amount 10.1x customer average; 6322 km from home; high-risk merchant (Travel)
+TXN_0091401,CUST_00873,2026-09-07 09:40:02,Mobile App,Garissa,7888.92,1.0,1,4 failed auth attempts; new device; amount 11.0x customer average; high-risk merchant (Crypto/Forex)
+TXN_0091388,CUST_05603,2026-09-07 06:02:00,Internet Banking,Machakos,12253.68,1.0,1,2 failed auth attempts; new device; amount 13.0x customer average; 443 km from home; high-risk merchant (Electronics)
+TXN_0091382,CUST_01060,2026-09-07 03:55:41,Internet Banking,Eldoret,210435.3,1.0,1,amount 1478.2x customer average; account under 30 days old; night-time
+TXN_0091368,CUST_03005,2026-09-07 00:53:02,Card Not Present,New York,7870.15,1.0,1,international location; amount 6.9x customer average; 4375 km from home; high-risk merchant (Electronics); night-time
+TXN_0091364,CUST_07329,2026-09-06 23:54:48,Internet Banking,Nairobi,5072.9,1.0,1,2 failed auth attempts; new device; amount 3.8x customer average; high-risk merchant (Crypto/Forex)
+TXN_0091360,CUST_04724,2026-09-06 23:14:55,Card Not Present,Lagos,3646.85,1.0,1,2 failed auth attempts; international location; high-risk merchant (Crypto/Forex)
+TXN_0091306,CUST_00480,2026-09-06 11:19:17,Card Not Present,London,2368.23,1.0,1,international location; amount 5.7x customer average; 5189 km from home; high-risk merchant (Crypto/Forex)
+TXN_0091292,CUST_02473,2026-09-06 07:59:40,Internet Banking,Eldoret,2881.74,1.0,1,3 failed auth attempts; new device; amount 8.9x customer average; high-risk merchant (Electronics)
+TXN_0091289,CUST_02023,2026-09-06 07:38:30,Mobile App,Nairobi,2578.27,1.0,1,3 failed auth attempts; new device; amount 4.9x customer average; 439 km from home; high-risk merchant (Electronics)
+TXN_0091282,CUST_06203,2026-09-06 06:21:14,ATM,Kisumu,12399.24,1.0,1,amount 9.1x customer average; 402 km from home
+TXN_0091949,CUST_07427,2026-09-12 12:14:49,Card Not Present,Kitale,5581.61,1.0,1,amount 8.6x customer average; 445 km from home; high-risk merchant (Travel)
+TXN_0091880,CUST_07586,2026-09-11 19:49:34,Card Not Present,Dubai,7849.89,1.0,1,new device; international location; amount 12.6x customer average; 3760 km from home; high-risk merchant (Travel)
+TXN_0091857,CUST_01691,2026-09-11 14:14:58,Mobile App,Thika,4093.22,1.0,1,2 failed auth attempts; high-risk merchant (Crypto/Forex)
+TXN_0091852,CUST_04734,2026-09-11 13:41:42,Card Not Present,Nairobi,11965.74,1.0,1,amount 3.6x customer average; high-risk merchant (Crypto/Forex)
+TXN_0091832,CUST_02262,2026-09-11 09:39:57,Card Not Present,Dubai,8216.73,1.0,1,international location; amount 6.1x customer average; 6401 km from home; high-risk merchant (Electronics)
+TXN_0091743,CUST_02394,2026-09-10 11:03:40,Internet Banking,Nairobi,109593.14,1.0,1,amount 113.7x customer average; account under 30 days old
+TXN_0091697,CUST_06097,2026-09-10 01:18:40,Card Not Present,Nairobi,533.43,1.0,1,3 failed auth attempts; new device; high-risk merchant (Electronics); night-time
+TXN_0091694,CUST_07902,2026-09-10 00:48:14,ATM,Nakuru,13470.8,1.0,1,amount 5.3x customer average; account under 30 days old; 621 km from home; night-time
+TXN_0091676,CUST_04561,2026-09-09 20:59:17,Mobile App,Kitale,2043.65,1.0,1,3 failed auth attempts; high-risk merchant (Betting/Gaming)
+TXN_0091671,CUST_07001,2026-09-09 19:48:16,Card Not Present,Mumbai,30281.47,1.0,1,international location; amount 9.9x customer average; 5916 km from home; high-risk merchant (Betting/Gaming)
+TXN_0091609,CUST_01734,2026-09-09 08:23:49,Card Not Present,Johannes,7259.74,1.0,1,international location; amount 10.2x customer average; account under 30 days old; 3850 km from home; high-risk merchant (Crypto/Forex)
+TXN_0091580,CUST_07783,2026-09-09 01:57:08,Internet Banking,Kisumu,186781.23,1.0,1,amount 112.3x customer average; account under 30 days old; high-risk merchant (Crypto/Forex); night-time
+TXN_0091572,CUST_06367,2026-09-08 23:54:46,Mobile App,Mombasa,128714.87,1.0,1,amount 143.5x customer average; account under 30 days old; high-risk merchant (Crypto/Forex)
+TXN_0092395,CUST_04073,2026-09-16 21:04:02,ATM,New York,2977.69,1.0,1,international location; amount 12.2x customer average; 7204 km from home; high-risk merchant (Crypto/Forex)
+TXN_0092376,CUST_04548,2026-09-16 17:57:11,Internet Banking,Nairobi,3403.78,1.0,1,3 failed auth attempts; new device; amount 9.5x customer average; high-risk merchant (Electronics)
+TXN_0092370,CUST_00063,2026-09-16 17:15:56,Internet Banking,Kisumu,112424.04,1.0,1,amount 65.8x customer average; account under 30 days old
+TXN_0092356,CUST_02476,2026-09-16 14:36:40,Card Not Present,Nairobi,2082.77,1.0,1,amount 6.4x customer average; account under 30 days old; 353 km from home; high-risk merchant (Crypto/Forex)
+TXN_0092301,CUST_00081,2026-09-16 02:57:38,Mobile App,Nakuru,17430.63,1.0,1,2 failed auth attempts; new device; amount 10.6x customer average; 507 km from home; high-risk merchant (Electronics)
+TXN_0092242,CUST_00442,2026-09-15 12:46:35,ATM,Mumbai,5630.84,1.0,1,international location; amount 5.8x customer average; 7171 km from home; high-risk merchant (Crypto/Forex)
+TXN_0092184,CUST_05883,2026-09-14 18:09:10,Card Not Present,Thika,16905.3,1.0,1,amount 6.7x customer average; high-risk merchant (Travel)
+TXN_0092142,CUST_02023,2026-09-14 10:28:04,POS,Nairobi,2279.81,1.0,1,amount 3.6x customer average
+TXN_0092122,CUST_05043,2026-09-14 04:39:08,Internet Banking,Nairobi,210731.67,1.0,1,2 failed auth attempts; amount 801.7x customer average; account under 30 days old; high-risk merchant (Crypto/Forex); night-time
+TXN_0092104,CUST_02129,2026-09-14 00:05:48,Card Not Present,New York,1095.4,1.0,1,international location; amount 3.8x customer average; 8016 km from home; high-risk merchant (Travel); night-time
+TXN_0092103,CUST_05534,2026-09-14 00:00:11,Card Not Present,New York,20789.18,1.0,1,international location; amount 5.1x customer average; 5394 km from home; high-risk merchant (Travel); night-time
+TXN_0092097,CUST_07922,2026-09-13 22:26:49,Mobile App,Mombasa,1477.73,1.0,1,3 failed auth attempts; new device; amount 5.1x customer average; 544 km from home
+TXN_0092063,CUST_00334,2026-09-13 15:14:51,Card Not Present,Nyeri,6884.24,1.0,1,amount 3.1x customer average; high-risk merchant (Betting/Gaming)
+TXN_0092046,CUST_00114,2026-09-13 12:19:25,Card Not Present,Kisumu,568.49,1.0,1,high-risk merchant (Electronics)
+TXN_0092027,CUST_05842,2026-09-13 07:06:52,Mobile App,Nairobi,5876.95,1.0,1,3 failed auth attempts; new device; amount 4.5x customer average
+TXN_0092697,CUST_05810,2026-09-19 19:42:43,Mobile App,Eldoret,1382.86,1.0,1,high-risk merchant (Betting/Gaming)
+TXN_0092681,CUST_00870,2026-09-19 16:16:56,Mobile App,Nairobi,180906.04,1.0,1,amount 617.8x customer average; account under 30 days old
+TXN_0092650,CUST_01078,2026-09-19 08:40:10,POS,Mombasa,2463.54,1.0,1,598 km from home; high-risk merchant (Electronics)
+TXN_0092639,CUST_07587,2026-09-19 06:40:02,Internet Banking,Nairobi,73581.16,1.0,1,amount 19.6x customer average; account under 30 days old; 313 km from home; high-risk merchant (Crypto/Forex)
+TXN_0092609,CUST_04316,2026-09-19 00:12:16,POS,Nakuru,4095.27,1.0,1,amount 3.8x customer average; account under 30 days old; 317 km from home; night-time
+TXN_0092598,CUST_04496,2026-09-18 22:06:36,Internet Banking,Nairobi,61498.99,1.0,1,amount 16.6x customer average; account under 30 days old; high-risk merchant (Crypto/Forex)
+TXN_0092587,CUST_06033,2026-09-18 18:57:24,Mobile App,Nairobi,3738.27,1.0,1,high-risk merchant (Betting/Gaming)
+TXN_0092541,CUST_06141,2026-09-18 08:23:23,Card Not Present,New York,9417.55,1.0,1,international location; amount 11.7x customer average; 7897 km from home; high-risk merchant (Betting/Gaming)
+TXN_0092523,CUST_00830,2026-09-18 03:43:14,Mobile App,Nairobi,93823.66,1.0,1,amount 607.9x customer average; account under 30 days old; high-risk merchant (Crypto/Forex); night-time
+TXN_0092468,CUST_05046,2026-09-17 14:02:03,Card Not Present,Johannes,6100.06,1.0,1,international location; amount 4.0x customer average; 5174 km from home; high-risk merchant (Crypto/Forex)
+TXN_0092465,CUST_05419,2026-09-17 12:52:29,ATM,Lagos,27327.32,1.0,1,international location; amount 10.4x customer average; account under 30 days old; 5839 km from home
+TXN_0092438,CUST_01845,2026-09-17 06:55:27,ATM,London,6199.18,1.0,1,international location; amount 6.0x customer average; 6599 km from home; high-risk merchant (Crypto/Forex)
+TXN_0092431,CUST_01225,2026-09-17 05:37:14,Mobile App,Nairobi,102790.87,1.0,1,amount 119.3x customer average; account under 30 days old; 322 km from home
+TXN_0092424,CUST_04674,2026-09-17 03:50:26,ATM,Mumbai,4159.51,1.0,1,international location; amount 8.6x customer average; 3718 km from home; high-risk merchant (Crypto/Forex); night-time
+TXN_0092422,CUST_06282,2026-09-17 03:13:51,Internet Banking,Nairobi,956.6,1.0,1,3 failed auth attempts; new device; amount 4.9x customer average; high-risk merchant (Crypto/Forex); night-time
+TXN_0092399,CUST_01507,2026-09-16 21:34:32,Mobile App,Eldoret,3049.35,1.0,1,2 failed auth attempts; new device; amount 8.3x customer average; 415 km from home
+TXN_0093005,CUST_04749,2026-09-22 12:52:14,Internet Banking,Machakos,9165.92,1.0,1,2 failed auth attempts; new device; amount 13.2x customer average
+TXN_0092971,CUST_02971,2026-09-22 03:19:46,ATM,London,4225.51,1.0,1,international location; amount 8.3x customer average; 9310 km from home; night-time
+TXN_0092967,CUST_00420,2026-09-22 02:57:24,ATM,Naivasha,8120.08,1.0,1,amount 8.7x customer average; night-time
+TXN_0092928,CUST_06924,2026-09-21 19:48:47,Card Not Present,Johannes,6446.81,1.0,1,international location; amount 9.3x customer average; 7485 km from home; high-risk merchant (Betting/Gaming)
+TXN_0092924,CUST_03739,2026-09-21 18:59:11,Card Not Present,Thika,29105.23,1.0,1,amount 12.1x customer average; high-risk merchant (Betting/Gaming)
+TXN_0092883,CUST_03505,2026-09-21 11:10:16,Card Not Present,Eldoret,4073.78,1.0,1,amount 10.4x customer average; high-risk merchant (Betting/Gaming)
+TXN_0092875,CUST_01853,2026-09-21 09:13:50,Mobile App,Kisumu,1444.76,1.0,1,3 failed auth attempts; high-risk merchant (Crypto/Forex)
+TXN_0092859,CUST_05615,2026-09-21 05:25:02,ATM,Nakuru,12212.73,1.0,1,amount 8.1x customer average; 483 km from home
+TXN_0092855,CUST_06131,2026-09-21 04:57:31,Mobile App,Nairobi,9839.71,1.0,1,2 failed auth attempts; new device; amount 6.0x customer average; 590 km from home; high-risk merchant (Crypto/Forex)
+TXN_0092835,CUST_02008,2026-09-21 01:44:15,Mobile App,Nairobi,231807.22,1.0,1,amount 237.6x customer average; account under 30 days old; high-risk merchant (Crypto/Forex); night-time
+TXN_0092819,CUST_03527,2026-09-20 22:40:55,Mobile App,Nairobi,1657.89,1.0,1,2 failed auth attempts; amount 4.9x customer average; high-risk merchant (Betting/Gaming)
+TXN_0092813,CUST_06748,2026-09-20 21:42:15,Mobile App,Kisumu,5513.02,1.0,1,2 failed auth attempts; new device; amount 10.5x customer average; 540 km from home; high-risk merchant (Crypto/Forex)
+TXN_0092767,CUST_02401,2026-09-20 11:35:31,POS,Kisumu,6875.48,1.0,1,amount 6.6x customer average; 361 km from home; high-risk merchant (Electronics)
+TXN_0092716,CUST_05707,2026-09-20 00:21:46,Mobile App,Machakos,6966.29,1.0,1,4 failed auth attempts; new device; amount 9.0x customer average; 579 km from home; high-risk merchant (Electronics)
+TXN_0092714,CUST_01052,2026-09-19 23:27:32,Card Not Present,Nairobi,5665.24,1.0,1,amount 3.5x customer average; high-risk merchant (Betting/Gaming)
+TXN_0092700,CUST_05117,2026-09-19 20:35:49,Mobile App,Kisumu,3719.25,1.0,1,3 failed auth attempts; high-risk merchant (Electronics)
+TXN_0093520,CUST_07525,2026-09-27 11:23:08,ATM,Nairobi,4603.73,1.0,1,amount 8.0x customer average; account under 30 days old; 552 km from home
+TXN_0093508,CUST_00702,2026-09-27 09:13:47,POS,London,2286.32,1.0,1,international location; amount 9.3x customer average; 10038 km from home; high-risk merchant (Crypto/Forex)
+TXN_0093498,CUST_00924,2026-09-27 07:33:50,Mobile App,Kisumu,209659.8,1.0,1,new device; amount 349.9x customer average; account under 30 days old; 344 km from home; high-risk merchant (Crypto/Forex)
+TXN_0093449,CUST_06650,2026-09-26 21:49:54,Internet Banking,Nairobi,9955.3,1.0,1,3 failed auth attempts; new device; amount 8.4x customer average; 552 km from home
+TXN_0093391,CUST_02835,2026-09-26 07:38:41,Mobile App,Nakuru,3991.35,1.0,1,high-risk merchant (Electronics)
+TXN_0093321,CUST_02529,2026-09-25 17:51:25,Mobile App,Nyeri,16788.73,1.0,1,3 failed auth attempts; new device; amount 6.7x customer average; high-risk merchant (Crypto/Forex)
+TXN_0093302,CUST_05624,2026-09-25 12:26:33,Mobile App,Nakuru,8270.12,1.0,1,3 failed auth attempts; new device; amount 8.9x customer average; high-risk merchant (Electronics)
+TXN_0093283,CUST_04491,2026-09-25 07:38:00,Mobile App,Kisumu,18616.46,1.0,1,2 failed auth attempts; new device; amount 8.1x customer average; 409 km from home; high-risk merchant (Electronics)
+TXN_0093249,CUST_05753,2026-09-24 23:04:30,Card Not Present,Eldoret,1348.24,1.0,1,2 failed auth attempts; high-risk merchant (Electronics)
+TXN_0093201,CUST_00580,2026-09-24 11:41:11,POS,Nairobi,3151.71,1.0,1,amount 5.3x customer average; 678 km from home
+TXN_0093129,CUST_00048,2026-09-23 15:34:24,Internet Banking,Nairobi,206282.75,1.0,1,amount 444.8x customer average; account under 30 days old; high-risk merchant (Crypto/Forex)
+TXN_0093065,CUST_06144,2026-09-23 02:23:40,Card Not Present,Johannes,20080.45,1.0,1,international location; amount 10.7x customer average; 4422 km from home; high-risk merchant (Crypto/Forex); night-time
+TXN_0093059,CUST_07980,2026-09-23 01:10:21,Card Not Present,Mombasa,2785.48,1.0,1,amount 3.5x customer average; high-risk merchant (Crypto/Forex); night-time
+TXN_0093052,CUST_07721,2026-09-23 00:03:05,Mobile App,Nairobi,4276.08,1.0,1,4 failed auth attempts; new device; amount 8.9x customer average; account under 30 days old; 424 km from home
+TXN_0093042,CUST_03490,2026-09-22 21:03:59,Mobile App,Mombasa,49394.81,1.0,1,amount 26.8x customer average; account under 30 days old; high-risk merchant (Crypto/Forex)
+TXN_0093030,CUST_07501,2026-09-22 17:58:28,Mobile App,Kisumu,219835.22,1.0,1,amount 927.5x customer average; account under 30 days old
+TXN_0093989,CUST_03309,2026-10-01 17:54:52,Mobile App,Kisumu,430.94,1.0,1,high-risk merchant (Betting/Gaming)
+TXN_0093965,CUST_05638,2026-10-01 12:08:59,Mobile App,Eldoret,29542.75,1.0,1,3 failed auth attempts; new device; amount 10.3x customer average; 476 km from home; high-risk merchant (Crypto/Forex)
+TXN_0093924,CUST_07848,2026-10-01 04:36:41,POS,Nairobi,1977.1,1.0,1,amount 7.7x customer average; high-risk merchant (Electronics); night-time
+TXN_0093909,CUST_04528,2026-10-01 01:38:01,Card Not Present,Nakuru,4234.88,1.0,1,3 failed auth attempts; amount 4.9x customer average; high-risk merchant (Electronics); night-time
+TXN_0093864,CUST_07723,2026-09-30 16:11:10,POS,Nairobi,3070.71,1.0,1,amount 4.4x customer average; 317 km from home; high-risk merchant (Electronics)
+TXN_0093808,CUST_05567,2026-09-30 05:11:27,Mobile App,Nakuru,2884.25,1.0,1,2 failed auth attempts; amount 7.7x customer average; high-risk merchant (Crypto/Forex)
+TXN_0093800,CUST_06657,2026-09-30 03:47:08,ATM,Kisumu,11345.46,1.0,1,amount 8.0x customer average; 747 km from home; night-time
+TXN_0093729,CUST_03473,2026-09-29 12:27:10,Mobile App,Kisumu,2242.94,1.0,1,3 failed auth attempts; high-risk merchant (Electronics)
+TXN_0093692,CUST_06454,2026-09-29 06:32:45,Mobile App,Nairobi,3438.94,1.0,1,2 failed auth attempts; high-risk merchant (Electronics)
+TXN_0093580,CUST_03772,2026-09-28 00:48:19,Mobile App,Garissa,375.96,1.0,1,2 failed auth attempts; high-risk merchant (Electronics); night-time
+TXN_0093569,CUST_07516,2026-09-27 23:18:23,Mobile App,Kisumu,18963.85,1.0,1,2 failed auth attempts; new device; amount 12.7x customer average; account under 30 days old; high-risk merchant (Crypto/Forex)
+TXN_0093567,CUST_01091,2026-09-27 22:55:28,Mobile App,Nairobi,2325.67,1.0,1,3 failed auth attempts; high-risk merchant (Betting/Gaming)
+TXN_0094667,CUST_04762,2026-10-08 09:43:15,Internet Banking,Kisumu,3501.22,1.0,1,2 failed auth attempts; new device; amount 5.6x customer average
+TXN_0094612,CUST_07232,2026-10-07 18:44:35,Card Not Present,Nairobi,9606.36,1.0,1,amount 7.3x customer average; account under 30 days old; 362 km from home; high-risk merchant (Electronics)
+TXN_0094526,CUST_07191,2026-10-06 19:56:27,Card Not Present,Kisumu,6196.26,1.0,1,amount 4.5x customer average; high-risk merchant (Crypto/Forex)
+TXN_0094512,CUST_02216,2026-10-06 16:15:03,Internet Banking,Nairobi,10277.3,1.0,1,2 failed auth attempts; new device; amount 12.1x customer average; account under 30 days old; 410 km from home
+TXN_0094492,CUST_00214,2026-10-06 11:31:44,ATM,Dubai,22817.69,1.0,1,international location; amount 10.0x customer average; 3655 km from home
+TXN_0094449,CUST_00985,2026-10-06 04:27:04,Card Not Present,Johannes,4561.3,1.0,1,international location; amount 5.1x customer average; 2099 km from home; high-risk merchant (Electronics); night-time
+TXN_0094417,CUST_02001,2026-10-05 20:40:27,Internet Banking,Nyeri,21082.65,1.0,1,2 failed auth attempts; new device; amount 11.7x customer average; 505 km from home; high-risk merchant (Crypto/Forex)
+TXN_0094389,CUST_04964,2026-10-05 13:02:36,POS,Nairobi,9809.98,1.0,1,amount 5.8x customer average; high-risk merchant (Electronics)
+TXN_0094349,CUST_04018,2026-10-05 04:48:55,Mobile App,Mombasa,10586.52,1.0,1,2 failed auth attempts; new device; amount 10.1x customer average; 523 km from home; night-time
+TXN_0094304,CUST_04636,2026-10-04 19:13:06,POS,Mumbai,2376.79,1.0,1,international location; amount 4.4x customer average; 2540 km from home
+TXN_0094220,CUST_05106,2026-10-03 23:46:32,POS,Johannes,6786.5,1.0,1,international location; amount 7.2x customer average; 3164 km from home
+TXN_0094206,CUST_05753,2026-10-03 20:16:08,Mobile App,Eldoret,1987.01,1.0,1,high-risk merchant (Crypto/Forex)
+TXN_0094130,CUST_03198,2026-10-03 01:47:59,Card Not Present,Nairobi,3025.26,1.0,1,3 failed auth attempts; high-risk merchant (Electronics); night-time
+TXN_0094099,CUST_07645,2026-10-02 16:49:33,Card Not Present,Dubai,38303.15,1.0,1,international location; amount 11.0x customer average; 6781 km from home; high-risk merchant (Travel)
+TXN_0094085,CUST_04315,2026-10-02 13:18:30,Internet Banking,Nairobi,3163.04,1.0,1,3 failed auth attempts; new device; amount 9.4x customer average; 448 km from home; high-risk merchant (Crypto/Forex)
+TXN_0094060,CUST_06206,2026-10-02 07:46:01,Card Not Present,Nakuru,2307.82,1.0,1,amount 5.1x customer average; high-risk merchant (Electronics)
+TXN_0095075,CUST_02594,2026-10-12 11:23:38,Card Not Present,New York,5396.68,1.0,1,international location; amount 7.5x customer average; 6422 km from home; high-risk merchant (Crypto/Forex)
+TXN_0095040,CUST_04051,2026-10-12 02:23:51,Card Not Present,Malindi,1659.93,1.0,1,amount 4.3x customer average; 349 km from home; high-risk merchant (Travel); night-time
+TXN_0095038,CUST_06928,2026-10-12 02:21:51,Card Not Present,Dubai,7939.68,1.0,1,2 failed auth attempts; international location; amount 7.1x customer average; 9672 km from home; high-risk merchant (Travel)
+TXN_0095023,CUST_01486,2026-10-11 22:53:17,Card Not Present,Nairobi,4857.3,1.0,1,amount 3.4x customer average; account under 30 days old; high-risk merchant (Betting/Gaming)
+TXN_0094968,CUST_07585,2026-10-11 04:35:29,Card Not Present,Kisumu,9017.66,1.0,1,amount 9.6x customer average; high-risk merchant (Betting/Gaming); night-time
+TXN_0094937,CUST_00833,2026-10-10 21:55:21,Mobile App,Mombasa,12518.0,1.0,1,3 failed auth attempts; new device; amount 5.8x customer average; high-risk merchant (Crypto/Forex)
+TXN_0094862,CUST_02436,2026-10-10 02:50:37,Mobile App,Malindi,967.51,1.0,1,3 failed auth attempts; high-risk merchant (Crypto/Forex); night-time
+TXN_0094857,CUST_03709,2026-10-10 02:22:05,ATM,Dubai,7681.92,1.0,1,international location; amount 7.4x customer average; 6797 km from home; high-risk merchant (Travel); night-time
+TXN_0094814,CUST_02910,2026-10-09 17:21:05,Card Not Present,Dubai,12948.28,1.0,1,international location; amount 10.6x customer average; 3383 km from home; high-risk merchant (Crypto/Forex)
+TXN_0094791,CUST_05549,2026-10-09 11:57:29,ATM,Nakuru,1743.46,1.0,1,amount 3.9x customer average; 743 km from home
+TXN_0094779,CUST_07145,2026-10-09 09:54:50,POS,Nyeri,4339.06,1.0,1,amount 7.2x customer average; account under 30 days old; 424 km from home; high-risk merchant (Electronics)
+TXN_0094747,CUST_01281,2026-10-09 01:00:32,Internet Banking,Nairobi,2854.77,1.0,1,3 failed auth attempts; new device; amount 9.0x customer average; high-risk merchant (Electronics); night-time
+TXN_0094726,CUST_04414,2026-10-08 21:20:59,Card Not Present,Dubai,11559.89,1.0,1,international location; amount 10.1x customer average; 8070 km from home; high-risk merchant (Electronics)
+TXN_0094696,CUST_02130,2026-10-08 15:48:35,Internet Banking,Nairobi,210428.71,1.0,1,amount 194.7x customer average; account under 30 days old
+TXN_0094684,CUST_02214,2026-10-08 13:46:43,Card Not Present,Johannes,14930.22,1.0,1,international location; amount 7.4x customer average; 4205 km from home; high-risk merchant (Electronics)
+TXN_0095405,CUST_00834,2026-10-15 21:57:38,Mobile App,Nakuru,803.63,1.0,1,high-risk merchant (Electronics)
+TXN_0095373,CUST_04869,2026-10-15 14:25:36,Mobile App,Mombasa,10773.08,1.0,1,3 failed auth attempts; new device; amount 7.1x customer average; 337 km from home
+TXN_0095341,CUST_03700,2026-10-15 06:11:12,Card Not Present,Mombasa,12905.66,1.0,1,amount 8.9x customer average; 415 km from home; high-risk merchant (Electronics)
+TXN_0095309,CUST_07494,2026-10-14 23:13:55,Internet Banking,Nairobi,123777.82,1.0,1,amount 222.9x customer average; account under 30 days old; 319 km from home
+TXN_0095288,CUST_07626,2026-10-14 19:21:45,Mobile App,Nairobi,207109.36,1.0,1,amount 382.6x customer average; account under 30 days old; high-risk merchant (Crypto/Forex)
+TXN_0095286,CUST_02290,2026-10-14 18:49:54,Internet Banking,Nairobi,38155.79,1.0,1,3 failed auth attempts; new device; amount 12.2x customer average; high-risk merchant (Crypto/Forex)
+TXN_0095243,CUST_03112,2026-10-14 09:10:16,Mobile App,Nairobi,3486.15,1.0,1,2 failed auth attempts; amount 5.5x customer average; high-risk merchant (Electronics)
+TXN_0095176,CUST_06014,2026-10-13 14:00:59,POS,Nakuru,3223.61,1.0,1,amount 3.6x customer average; 618 km from home; high-risk merchant (Electronics)
+TXN_0095162,CUST_02959,2026-10-13 09:53:48,Card Not Present,Dubai,2541.48,1.0,1,international location; amount 6.2x customer average; 6298 km from home; high-risk merchant (Electronics)
+TXN_0095120,CUST_07196,2026-10-12 23:20:05,Card Not Present,Malindi,8284.77,1.0,1,amount 4.0x customer average; high-risk merchant (Travel)
+TXN_0095098,CUST_07271,2026-10-12 17:14:40,Card Not Present,Kampala,2208.14,1.0,1,international location; amount 4.4x customer average; 7978 km from home; high-risk merchant (Crypto/Forex)
+TXN_0095091,CUST_06506,2026-10-12 15:31:51,Card Not Present,Lagos,26105.63,1.0,1,international location; amount 11.2x customer average; 2905 km from home; high-risk merchant (Betting/Gaming)
+TXN_0095778,CUST_00721,2026-10-19 17:52:30,Card Not Present,Kisumu,9061.98,1.0,1,amount 8.7x customer average; high-risk merchant (Travel)
+TXN_0095769,CUST_01769,2026-10-19 16:21:47,Card Not Present,Nairobi,2593.11,1.0,1,2 failed auth attempts; amount 4.9x customer average; high-risk merchant (Crypto/Forex)
+TXN_0095718,CUST_00222,2026-10-19 03:11:01,Card Not Present,New York,3336.96,1.0,1,international location; amount 12.0x customer average; 8126 km from home; high-risk merchant (Electronics); night-time
+TXN_0095684,CUST_03434,2026-10-18 15:43:58,Card Not Present,London,11079.7,1.0,1,international location; amount 5.1x customer average; 8579 km from home; high-risk merchant (Travel)
+TXN_0095669,CUST_04517,2026-10-18 12:10:33,Mobile App,Mombasa,4039.44,1.0,1,4 failed auth attempts; new device; amount 3.3x customer average; 447 km from home; high-risk merchant (Crypto/Forex)
+TXN_0095655,CUST_01519,2026-10-18 07:52:10,POS,Dubai,4062.23,1.0,1,international location; amount 4.7x customer average; 8936 km from home
+TXN_0095644,CUST_02856,2026-10-18 05:25:49,POS,Malindi,9735.41,1.0,1,amount 7.9x customer average
+TXN_0095620,CUST_02859,2026-10-17 23:43:30,POS,Eldoret,4740.96,1.0,1,amount 3.9x customer average
+TXN_0095601,CUST_02745,2026-10-17 19:07:02,Mobile App,Nairobi,42062.64,1.0,1,3 failed auth attempts; new device; amount 11.5x customer average; account under 30 days old; high-risk merchant (Electronics)
+TXN_0095568,CUST_06083,2026-10-17 11:25:08,Card Not Present,Kisumu,4172.75,1.0,1,2 failed auth attempts; amount 5.9x customer average; high-risk merchant (Betting/Gaming)
+TXN_0095556,CUST_02625,2026-10-17 08:45:44,Card Not Present,Dubai,11099.47,1.0,1,international location; amount 6.8x customer average; 6499 km from home; high-risk merchant (Travel)
+TXN_0095547,CUST_02676,2026-10-17 07:01:28,Internet Banking,Kisumu,139833.64,1.0,1,amount 92.1x customer average; account under 30 days old
+TXN_0095539,CUST_00223,2026-10-17 05:19:02,Internet Banking,Nakuru,18663.87,1.0,1,4 failed auth attempts; new device; amount 15.0x customer average; high-risk merchant (Crypto/Forex)
+TXN_0095520,CUST_00342,2026-10-17 00:09:43,Card Not Present,Malindi,3783.7,1.0,1,amount 6.4x customer average; high-risk merchant (Travel); night-time
+TXN_0095491,CUST_01990,2026-10-16 17:33:50,Card Not Present,London,16048.68,1.0,1,international location; amount 11.0x customer average; 6312 km from home; high-risk merchant (Betting/Gaming)
+TXN_0095432,CUST_06812,2026-10-16 04:39:02,Card Not Present,Nairobi,3703.93,1.0,1,amount 6.9x customer average; high-risk merchant (Crypto/Forex); night-time
+TXN_0096209,CUST_04532,2026-10-24 00:37:12,POS,Nairobi,17285.07,1.0,1,amount 6.9x customer average; 368 km from home; high-risk merchant (Electronics); night-time
+TXN_0096204,CUST_04092,2026-10-23 23:22:00,Card Not Present,Mumbai,6737.73,1.0,1,international location; amount 6.0x customer average; account under 30 days old; 10536 km from home; high-risk merchant (Travel)
+TXN_0096201,CUST_04162,2026-10-23 22:22:25,Mobile App,Nairobi,12943.12,1.0,1,4 failed auth attempts; new device; amount 7.9x customer average; account under 30 days old; high-risk merchant (Crypto/Forex)
+TXN_0096160,CUST_00307,2026-10-23 13:09:27,Mobile App,Mombasa,159392.97,1.0,1,amount 416.1x customer average; account under 30 days old
+TXN_0096114,CUST_04885,2026-10-23 04:32:59,Card Not Present,Nyeri,3879.75,1.0,1,3 failed auth attempts; new device; amount 3.3x customer average; high-risk merchant (Crypto/Forex); night-time
+TXN_0096053,CUST_05881,2026-10-22 12:01:25,Internet Banking,Nairobi,224804.17,1.0,1,amount 68.3x customer average; account under 30 days old; high-risk merchant (Crypto/Forex)
+TXN_0096046,CUST_06068,2026-10-22 10:16:09,Card Not Present,Nairobi,5841.68,1.0,1,amount 6.1x customer average; high-risk merchant (Betting/Gaming)
+TXN_0096026,CUST_05922,2026-10-22 05:21:28,Card Not Present,London,14019.51,1.0,1,international location; amount 6.8x customer average; 7962 km from home; high-risk merchant (Crypto/Forex)
+TXN_0095997,CUST_04508,2026-10-21 22:24:31,Card Not Present,Nairobi,3442.61,1.0,1,2 failed auth attempts; amount 13.6x customer average; high-risk merchant (Crypto/Forex)
+TXN_0095979,CUST_07355,2026-10-21 17:11:11,Mobile App,Mombasa,6948.76,1.0,1,2 failed auth attempts; new device; amount 3.8x customer average; high-risk merchant (Crypto/Forex)
+TXN_0095975,CUST_03930,2026-10-21 15:20:44,Mobile App,Naivasha,27993.71,1.0,1,2 failed auth attempts; new device; amount 7.4x customer average; 590 km from home; high-risk merchant (Crypto/Forex)
+TXN_0095937,CUST_05736,2026-10-21 08:38:23,Mobile App,Malindi,18779.51,1.0,1,2 failed auth attempts; new device; amount 5.8x customer average; 600 km from home; high-risk merchant (Electronics)
+TXN_0095927,CUST_07853,2026-10-21 07:19:44,Mobile App,Kisumu,78281.39,1.0,1,amount 142.9x customer average; account under 30 days old; high-risk merchant (Crypto/Forex)
+TXN_0095907,CUST_07572,2026-10-21 01:59:55,Mobile App,Malindi,165617.94,1.0,1,amount 389.4x customer average; account under 30 days old; night-time
+TXN_0095873,CUST_01997,2026-10-20 15:21:30,Internet Banking,Nairobi,41783.84,1.0,1,4 failed auth attempts; new device; amount 9.0x customer average; account under 30 days old; high-risk merchant (Crypto/Forex)
+TXN_0095853,CUST_01174,2026-10-20 10:00:29,Card Not Present,Eldoret,8695.64,1.0,1,amount 7.2x customer average; high-risk merchant (Betting/Gaming)
+TXN_0096623,CUST_07156,2026-10-28 04:07:12,Card Not Present,Mumbai,5215.77,1.0,1,international location; amount 4.1x customer average; 6464 km from home; high-risk merchant (Crypto/Forex); night-time
+TXN_0096562,CUST_00717,2026-10-27 14:15:09,Card Not Present,Johannes,3132.54,1.0,1,international location; amount 8.5x customer average; 6243 km from home; high-risk merchant (Travel)
+TXN_0096501,CUST_02468,2026-10-26 23:42:52,POS,Kisumu,10207.91,1.0,1,amount 8.5x customer average
+TXN_0096478,CUST_04595,2026-10-26 19:35:25,Internet Banking,Nairobi,185893.25,1.0,1,amount 164.4x customer average; account under 30 days old
+TXN_0096420,CUST_00183,2026-10-26 04:59:32,Card Not Present,Kisumu,4290.7,1.0,1,amount 4.2x customer average; high-risk merchant (Crypto/Forex); night-time
+TXN_0096419,CUST_03862,2026-10-26 04:51:34,Internet Banking,Nairobi,45860.0,1.0,1,amount 54.2x customer average; account under 30 days old; night-time
+TXN_0096406,CUST_03483,2026-10-26 02:49:40,Card Not Present,Nyeri,438.1,1.0,1,high-risk merchant (Betting/Gaming); night-time
+TXN_0096368,CUST_00642,2026-10-25 15:44:06,Card Not Present,Dubai,29047.59,1.0,1,2 failed auth attempts; international location; amount 11.7x customer average; 5700 km from home; high-risk merchant (Electronics)
+TXN_0096357,CUST_07009,2026-10-25 13:10:15,Internet Banking,Nairobi,1211.51,1.0,1,3 failed auth attempts; new device; amount 7.2x customer average; high-risk merchant (Electronics)
+TXN_0096346,CUST_03041,2026-10-25 09:56:22,Internet Banking,Mombasa,20494.03,1.0,1,2 failed auth attempts; new device; amount 8.0x customer average; 436 km from home
+TXN_0096342,CUST_02128,2026-10-25 08:50:38,Mobile App,Nairobi,4057.64,1.0,1,4 failed auth attempts; new device; amount 7.8x customer average; 514 km from home; high-risk merchant (Crypto/Forex)
+TXN_0096340,CUST_01285,2026-10-25 08:10:40,Internet Banking,Naivasha,159812.98,1.0,1,amount 125.8x customer average; account under 30 days old; high-risk merchant (Crypto/Forex)
+TXN_0096310,CUST_02196,2026-10-25 01:54:57,Internet Banking,Thika,8112.14,1.0,1,3 failed auth attempts; new device; amount 7.7x customer average; night-time
+TXN_0096241,CUST_06940,2026-10-24 06:00:06,Mobile App,Nairobi,1724.55,1.0,1,3 failed auth attempts; high-risk merchant (Electronics)
+TXN_0096229,CUST_04166,2026-10-24 03:18:11,Mobile App,Nairobi,907.39,1.0,1,2 failed auth attempts; high-risk merchant (Electronics); night-time
+TXN_0096222,CUST_03130,2026-10-24 02:19:41,Internet Banking,Malindi,185348.56,1.0,1,amount 84.8x customer average; account under 30 days old; night-time
+TXN_0097235,CUST_01653,2026-11-03 00:49:10,Mobile App,Nairobi,405.72,1.0,1,2 failed auth attempts; high-risk merchant (Betting/Gaming); night-time
+TXN_0097179,CUST_06558,2026-11-02 11:29:26,Mobile App,Nairobi,33918.11,1.0,1,2 failed auth attempts; new device; amount 11.6x customer average
+TXN_0097152,CUST_05676,2026-11-02 04:49:19,Card Not Present,Machakos,2396.14,1.0,1,new device; high-risk merchant (Betting/Gaming); night-time
+TXN_0097151,CUST_03672,2026-11-02 04:32:02,ATM,Nakuru,1862.0,1.0,1,amount 3.7x customer average; night-time
+TXN_0097150,CUST_06431,2026-11-02 04:18:18,Mobile App,Mombasa,651.73,1.0,1,2 failed auth attempts; high-risk merchant (Betting/Gaming); night-time
+TXN_0097123,CUST_07626,2026-11-01 21:34:53,Internet Banking,Nairobi,1673.76,1.0,1,2 failed auth attempts; new device; amount 3.6x customer average; high-risk merchant (Crypto/Forex)
+TXN_0097115,CUST_00798,2026-11-01 19:36:41,ATM,Lagos,25185.1,1.0,1,international location; amount 9.3x customer average; 5163 km from home; high-risk merchant (Crypto/Forex)
+TXN_0096894,CUST_06705,2026-10-30 15:41:54,Card Not Present,London,8844.42,1.0,1,international location; amount 7.8x customer average; 2422 km from home
+TXN_0096879,CUST_04981,2026-10-30 12:13:40,Mobile App,Naivasha,1239.41,1.0,1,high-risk merchant (Betting/Gaming)
+TXN_0096857,CUST_06221,2026-10-30 07:20:08,POS,New York,7941.2,1.0,1,international location; amount 6.6x customer average; 4039 km from home; high-risk merchant (Travel)
+TXN_0096842,CUST_03131,2026-10-30 04:15:40,Mobile App,Mombasa,3828.35,1.0,1,2 failed auth attempts; amount 7.3x customer average; high-risk merchant (Betting/Gaming); night-time
+TXN_0096841,CUST_02751,2026-10-30 04:07:38,Mobile App,Nairobi,4325.48,1.0,1,3 failed auth attempts; amount 5.4x customer average; high-risk merchant (Crypto/Forex); night-time
+TXN_0096832,CUST_07927,2026-10-30 02:43:48,Mobile App,Nairobi,6208.54,1.0,1,3 failed auth attempts; new device; amount 5.3x customer average; 438 km from home; high-risk merchant (Electronics)
+TXN_0096825,CUST_02388,2026-10-30 01:49:32,POS,Nairobi,1749.54,1.0,1,amount 7.7x customer average; 590 km from home; high-risk merchant (Electronics); night-time
+TXN_0096760,CUST_07167,2026-10-29 11:49:03,ATM,London,6089.68,1.0,1,international location; amount 3.5x customer average; 9566 km from home; high-risk merchant (Travel)
+TXN_0096676,CUST_02218,2026-10-28 16:20:53,Internet Banking,Naivasha,3936.6,1.0,1,2 failed auth attempts; new device; amount 3.5x customer average; high-risk merchant (Electronics)
+TXN_0097572,CUST_04320,2026-11-06 07:03:46,POS,Mombasa,4316.47,1.0,1,amount 4.1x customer average
+TXN_0097547,CUST_03673,2026-11-06 01:23:44,Mobile App,Nairobi,3270.39,1.0,1,4 failed auth attempts; new device; amount 9.7x customer average; 384 km from home; night-time
+TXN_0097528,CUST_02107,2026-11-05 20:21:26,POS,Mumbai,15462.36,1.0,1,international location; amount 9.8x customer average; 4933 km from home; high-risk merchant (Crypto/Forex)
+TXN_0097479,CUST_06158,2026-11-05 07:23:46,Card Not Present,Johannes,6736.34,1.0,1,international location; amount 6.5x customer average; 5766 km from home; high-risk merchant (Betting/Gaming)
+TXN_0097468,CUST_02472,2026-11-05 05:39:49,Card Not Present,Nyeri,6641.66,1.0,1,amount 10.2x customer average; 378 km from home; high-risk merchant (Betting/Gaming)
+TXN_0097465,CUST_00238,2026-11-05 05:03:22,Card Not Present,Thika,544.95,1.0,1,3 failed auth attempts; high-risk merchant (Electronics)
+TXN_0097449,CUST_06405,2026-11-05 01:27:47,POS,Nairobi,8703.3,1.0,1,amount 3.7x customer average; high-risk merchant (Electronics); night-time
+TXN_0097379,CUST_00258,2026-11-04 10:51:31,POS,Nairobi,7070.26,1.0,1,amount 4.9x customer average; 654 km from home
+TXN_0097367,CUST_07849,2026-11-04 09:08:44,Internet Banking,Nairobi,144511.55,1.0,1,amount 457.7x customer average; account under 30 days old
+TXN_0097363,CUST_07827,2026-11-04 08:11:07,Card Not Present,Thika,4299.94,1.0,1,2 failed auth attempts; amount 7.5x customer average; high-risk merchant (Betting/Gaming)
+TXN_0097358,CUST_00257,2026-11-04 07:08:07,Card Not Present,Thika,5794.73,1.0,1,amount 8.5x customer average; 312 km from home; high-risk merchant (Electronics)
+TXN_0097357,CUST_03086,2026-11-04 06:58:08,ATM,Dubai,12265.24,1.0,1,international location; amount 6.3x customer average; 9345 km from home; high-risk merchant (Travel)
+TXN_0097326,CUST_00661,2026-11-03 23:38:00,Card Not Present,Dubai,2695.0,1.0,1,international location; amount 8.4x customer average; 9431 km from home; high-risk merchant (Crypto/Forex)
+TXN_0097243,CUST_04027,2026-11-03 02:36:51,POS,Nakuru,6371.78,1.0,1,amount 5.9x customer average; 529 km from home; high-risk merchant (Electronics); night-time
+TXN_0099324,CUST_01200,2026-11-24 08:01:08,Mobile App,Eldoret,252443.35,1.0,1,amount 1495.0x customer average; account under 30 days old
+TXN_0099314,CUST_01690,2026-11-24 06:01:30,Internet Banking,Mombasa,92955.41,1.0,1,amount 124.7x customer average; account under 30 days old
+TXN_0099286,CUST_06638,2026-11-23 23:28:32,Internet Banking,Eldoret,217076.75,1.0,1,amount 1135.2x customer average; account under 30 days old; high-risk merchant (Crypto/Forex)
+TXN_0099273,CUST_04628,2026-11-23 20:49:44,Internet Banking,Nairobi,168320.16,1.0,1,amount 642.1x customer average; account under 30 days old; high-risk merchant (Crypto/Forex)
+TXN_0099251,CUST_03439,2026-11-23 15:43:06,POS,Nairobi,11720.55,1.0,1,amount 9.0x customer average; 620 km from home; high-risk merchant (Electronics)
+TXN_0099172,CUST_01470,2026-11-22 20:37:25,Card Not Present,Dubai,13754.59,1.0,1,international location; amount 6.6x customer average; 7244 km from home; high-risk merchant (Electronics)
+TXN_0099157,CUST_03460,2026-11-22 16:44:30,Internet Banking,Thika,3321.41,1.0,1,2 failed auth attempts; new device; amount 7.5x customer average; high-risk merchant (Crypto/Forex)
+TXN_0099113,CUST_07383,2026-11-22 05:21:59,ATM,London,2658.61,1.0,1,international location; amount 8.9x customer average; 8042 km from home; high-risk merchant (Travel)
+TXN_0099073,CUST_06665,2026-11-21 19:03:11,Internet Banking,Nairobi,183284.63,1.0,1,amount 168.2x customer average; account under 30 days old; high-risk merchant (Crypto/Forex)
+TXN_0099057,CUST_06468,2026-11-21 16:31:50,Card Not Present,Eldoret,3474.54,1.0,1,amount 11.0x customer average; high-risk merchant (Travel)
+TXN_0099028,CUST_02829,2026-11-21 08:20:05,Mobile App,Thika,2382.53,1.0,1,2 failed auth attempts; new device; amount 5.9x customer average; 486 km from home; high-risk merchant (Electronics)
+TXN_0099023,CUST_07453,2026-11-21 07:18:39,Internet Banking,Mombasa,26260.44,1.0,1,2 failed auth attempts; new device; amount 9.5x customer average
+TXN_0099009,CUST_02606,2026-11-21 02:40:09,Internet Banking,Nairobi,140325.05,1.0,1,amount 212.5x customer average; account under 30 days old; high-risk merchant (Crypto/Forex); night-time
+TXN_0098993,CUST_04842,2026-11-20 21:11:48,Card Not Present,Mombasa,3783.7,1.0,1,amount 6.1x customer average; high-risk merchant (Crypto/Forex)
+TXN_0098982,CUST_07818,2026-11-20 18:19:30,Internet Banking,Nakuru,101433.02,1.0,1,amount 158.6x customer average; account under 30 days old; high-risk merchant (Crypto/Forex)
+TXN_0098972,CUST_03150,2026-11-20 15:14:48,ATM,Nairobi,5719.4,1.0,1,amount 7.4x customer average; 646 km from home
+TXN_0097885,CUST_00612,2026-11-09 08:58:53,ATM,London,17555.61,1.0,1,international location; amount 9.3x customer average; 3150 km from home
+TXN_0097862,CUST_00559,2026-11-09 02:38:34,Card Not Present,Kisumu,2124.64,1.0,1,2 failed auth attempts; amount 6.7x customer average; high-risk merchant (Electronics); night-time
+TXN_0097855,CUST_00789,2026-11-09 01:30:41,ATM,Thika,1402.07,1.0,1,amount 4.9x customer average; night-time
+TXN_0097830,CUST_00965,2026-11-08 18:17:30,Mobile App,Malindi,2778.68,1.0,1,high-risk merchant (Electronics)
+TXN_0097803,CUST_04014,2026-11-08 10:46:31,Card Not Present,Johannes,4690.55,1.0,1,international location; amount 9.7x customer average; account under 30 days old; 5174 km from home; high-risk merchant (Crypto/Forex)
+TXN_0097778,CUST_02279,2026-11-08 05:08:17,Card Not Present,Dubai,5146.02,1.0,1,international location; amount 10.4x customer average; 8367 km from home; high-risk merchant (Crypto/Forex)
+TXN_0097772,CUST_06630,2026-11-08 03:22:46,POS,Eldoret,3379.07,1.0,1,amount 5.6x customer average; 653 km from home; high-risk merchant (Electronics); night-time
+TXN_0097759,CUST_07500,2026-11-08 00:37:41,Card Not Present,Johannes,2324.53,1.0,1,international location; amount 5.1x customer average; 4774 km from home; high-risk merchant (Betting/Gaming); night-time
+TXN_0097690,CUST_01040,2026-11-07 11:56:22,Internet Banking,Nairobi,107857.74,1.0,1,amount 62.4x customer average; account under 30 days old
+TXN_0097653,CUST_02577,2026-11-07 03:23:30,Internet Banking,Nakuru,1555.14,1.0,1,4 failed auth attempts; new device; amount 3.5x customer average; night-time
+TXN_0097589,CUST_04868,2026-11-06 11:43:53,Mobile App,Nairobi,9967.24,1.0,1,2 failed auth attempts; new device; amount 11.1x customer average; 564 km from home
+TXN_0097585,CUST_04240,2026-11-06 10:10:26,Card Not Present,Johannes,62332.21,1.0,1,international location; amount 8.2x customer average; 3460 km from home; high-risk merchant (Crypto/Forex)
+TXN_0097581,CUST_02212,2026-11-06 08:34:06,Internet Banking,Mombasa,9252.56,1.0,1,2 failed auth attempts; new device; amount 12.4x customer average; 502 km from home; high-risk merchant (Electronics)
+TXN_0098409,CUST_06724,2026-11-14 18:38:20,Mobile App,Nairobi,155979.35,1.0,1,new device; amount 319.0x customer average; account under 30 days old
+TXN_0098386,CUST_04988,2026-11-14 11:53:55,Card Not Present,Nairobi,2329.07,1.0,1,3 failed auth attempts; high-risk merchant (Crypto/Forex)
+TXN_0098357,CUST_07933,2026-11-14 04:41:25,Mobile App,Nairobi,205057.97,1.0,1,amount 136.7x customer average; account under 30 days old; high-risk merchant (Crypto/Forex); night-time
+TXN_0098273,CUST_06584,2026-11-13 09:05:02,Mobile App,Nairobi,1562.43,1.0,1,high-risk merchant (Electronics)
+TXN_0098210,CUST_00129,2026-11-12 21:07:41,Internet Banking,Nairobi,106410.64,1.0,1,amount 176.3x customer average; account under 30 days old
+TXN_0098209,CUST_04171,2026-11-12 21:02:39,Card Not Present,Garissa,806.19,1.0,1,2 failed auth attempts; new device; high-risk merchant (Betting/Gaming)
+TXN_0098201,CUST_01985,2026-11-12 19:03:30,Mobile App,Nakuru,6611.9,1.0,1,4 failed auth attempts; new device; amount 8.9x customer average; 363 km from home; high-risk merchant (Electronics)
+TXN_0098149,CUST_01994,2026-11-12 08:01:08,Card Not Present,Johannes,5285.48,1.0,1,international location; amount 6.5x customer average; 3278 km from home
+TXN_0098116,CUST_04672,2026-11-11 23:01:27,Card Not Present,Nairobi,1887.67,1.0,1,amount 3.6x customer average; high-risk merchant (Betting/Gaming)
+TXN_0098112,CUST_04769,2026-11-11 22:51:03,ATM,Kampala,5508.72,1.0,1,international location; amount 6.7x customer average; 8086 km from home
+TXN_0098079,CUST_06404,2026-11-11 15:07:43,POS,Kisumu,17653.1,1.0,1,amount 7.9x customer average; 467 km from home
+TXN_0098032,CUST_07125,2026-11-11 01:20:47,Mobile App,Nairobi,191581.25,1.0,1,amount 105.3x customer average; account under 30 days old; night-time
+TXN_0097986,CUST_03860,2026-11-10 13:24:45,Card Not Present,Johannes,4230.22,1.0,1,international location; amount 10.2x customer average; 8611 km from home; high-risk merchant (Betting/Gaming)
+TXN_0097892,CUST_07886,2026-11-09 10:07:50,Internet Banking,Nairobi,207183.17,1.0,1,amount 77.4x customer average; account under 30 days old
+TXN_0098611,CUST_01704,2026-11-16 21:23:51,Card Not Present,Nakuru,2227.85,1.0,1,3 failed auth attempts; high-risk merchant (Crypto/Forex)
+TXN_0098610,CUST_00578,2026-11-16 21:18:35,Card Not Present,New York,5568.37,1.0,1,international location; amount 5.4x customer average; 6057 km from home; high-risk merchant (Electronics)
+TXN_0098573,CUST_01657,2026-11-16 12:59:26,Card Not Present,Nairobi,15672.94,1.0,1,amount 5.3x customer average; high-risk merchant (Crypto/Forex)
+TXN_0098561,CUST_03378,2026-11-16 10:02:28,Internet Banking,Naivasha,166088.17,1.0,1,amount 198.0x customer average; account under 30 days old
+TXN_0098554,CUST_02081,2026-11-16 08:57:06,ATM,Lagos,9586.62,1.0,1,international location; amount 7.4x customer average; account under 30 days old; 8517 km from home
+TXN_0098548,CUST_02857,2026-11-16 07:35:44,Mobile App,Nakuru,1056.96,1.0,1,3 failed auth attempts; high-risk merchant (Electronics)

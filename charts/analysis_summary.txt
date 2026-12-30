@@ -1,0 +1,109 @@
+======================================================================
+1. LOAD & SANITY CHECKS
+======================================================================
+Rows: 100,000 | Columns: 19 | Customers: 7,980
+Date range: 2015-12-19 11:48:20 -> 2026-11-30 23:31:23
+Null cells: 98000 | Duplicate IDs: 0
+Fraud rate: 2.00% (2,000 fraud tx)
+Fraud value: KES 62,197,629 of KES 198,571,207 total (31.3%)
+
+======================================================================
+2. DATA CLEANING DEMO (transactions_dirty.csv)
+======================================================================
+Rows: 100,375 before -> 100,000 after | total issues: 2,098 before -> 0 after
+                                     before  after
+Duplicate transaction_id                375      0
+Missing amount                          125      0
+Missing location                        125      0
+Missing device_type                     125      0
+Negative amount                         187      0
+Amount spike (>50x customer median)     570      0
+Channel text inconsistent               216      0
+Location text inconsistent              375      0
+
+======================================================================
+3. EXPLORATORY VISUALS
+======================================================================
+
+Key takeaways
+- Riskiest channel: Card Not Present (7.8% fraud vs 2.0% overall)
+- Riskiest merchant category: Crypto/Forex (16.2% fraud vs 2.0% overall)
+- International transactions: 55.4% fraud vs 1.5% domestic
+- Night-time (00:00-04:59) fraud rate 2.1% vs 2.0% for the rest of the day
+- New device: 13.3% fraud | 2+ failed auth attempts: 30.3% fraud
+- Costliest typology: Mule / Syndicate (77% of all fraud value)
+
+======================================================================
+4. STATISTICAL TESTS (association with fraud_flag)
+======================================================================
+              feature                                                 test  effect_size   p_value
+distance_from_home_km Mann-Whitney U (effect = |P(fraud>legit) - 0.5| x 2)        0.992  0.00e+00
+               amount Mann-Whitney U (effect = |P(fraud>legit) - 0.5| x 2)        0.838  0.00e+00
+             location                              chi-square / Cramer's V        0.373  0.00e+00
+     is_international                              chi-square / Cramer's V        0.371  0.00e+00
+ failed_auth_attempts Mann-Whitney U (effect = |P(fraud>legit) - 0.5| x 2)        0.365  0.00e+00
+    tx_count_last_24h Mann-Whitney U (effect = |P(fraud>legit) - 0.5| x 2)        0.310 3.77e-194
+    merchant_category                              chi-square / Cramer's V        0.282  0.00e+00
+        is_new_device                              chi-square / Cramer's V        0.151  0.00e+00
+     transaction_type                              chi-square / Cramer's V        0.149  0.00e+00
+              channel                              chi-square / Cramer's V        0.147  0.00e+00
+         card_present                              chi-square / Cramer's V        0.014  1.10e-05
+  avg_customer_amount Mann-Whitney U (effect = |P(fraud>legit) - 0.5| x 2)        0.010  4.42e-01
+     account_age_days Mann-Whitney U (effect = |P(fraud>legit) - 0.5| x 2)        0.008  5.41e-01
+          device_type                              chi-square / Cramer's V        0.008  3.10e-01
+
+======================================================================
+5. FEATURE ENGINEERING
+======================================================================
+Engineered 16 leak-free behavioural features.
+
+======================================================================
+6. MODELLING & EVALUATION (time-based split)
+======================================================================
+Train: 90,766 rows, fraud 1.79% | Test: 9,234 rows, fraud 4.03% (372 fraud tx)
+                            model  ROC-AUC  PR-AUC  recall@1.0%  precision@1.0%  recall@2.6%  precision@2.6%  recall@5.0%  precision@5.0%
+                 Rule-based score   0.9789  0.8433       0.2473             1.0       0.5860          0.9083       0.8038          0.6472
+              Logistic regression   1.0000  0.9999       0.2473             1.0       0.6452          1.0000       1.0000          0.8052
+HistGradientBoosting (calibrated)   1.0000  1.0000       0.2473             1.0       0.6452          1.0000       1.0000          0.8052
+
+Cost-optimal threshold: 0.0123 | alert rate 4.12% | fraud value captured 100.0%
+Confusion matrix: TN=8,854 FP=8 FN=0 TP=372 | precision 97.89% | recall 100.00%
+
+======================================================================
+7. EXPLAINABILITY
+======================================================================
+Top features: distance_from_home_km, amount_ratio, tx_count_last_24h, merchant_category, is_high_risk_mcc, channel, transaction_type, account_age_days
+
+Recall by fraud typology at the chosen threshold:
+                         fraud_tx  caught  recall  value_caught_pct
+fraud_typology                                                     
+Account Takeover             68.0    68.0     1.0               1.0
+CNP E-commerce Fraud         80.0    80.0     1.0               1.0
+Card Skimming (ATM/POS)      52.0    52.0     1.0               1.0
+Card Testing / Velocity      71.0    71.0     1.0               1.0
+Impossible Travel            42.0    42.0     1.0               1.0
+Mule / Syndicate             59.0    59.0     1.0               1.0
+
+Sample alert reason codes:
+  TXN_0099965 | KES 7,274 | score 1.000 | international location; amount 10.4x customer average; 7329 km from home; high-risk merchant (Crypto/Forex)
+  TXN_0090769 | KES 5,046 | score 1.000 | 2 failed auth attempts; new device; amount 8.2x customer average; 543 km from home; night-time
+  TXN_0090776 | KES 54,284 | score 1.000 | 2 failed auth attempts; new device; amount 15.7x customer average; high-risk merchant (Crypto/Forex); night-time
+
+======================================================================
+8. GEOGRAPHIC DISPARATE-IMPACT CHECK
+======================================================================
+             n  alert_rate  fraud_rate  false_positive_rate  recall  fpr_ratio_vs_overall
+location                                                                                 
+Machakos   312      0.0224      0.0192               0.0033     1.0                3.6201
+Thika      516      0.0329      0.0310               0.0020     1.0                2.2155
+Nakuru     838      0.0358      0.0346               0.0012     1.0                1.3693
+Kisumu    1021      0.0343      0.0333               0.0010     1.0                1.1223
+Nairobi   3370      0.0344      0.0335               0.0009     1.0                1.0203
+Eldoret    606      0.0297      0.0297               0.0000     1.0                0.0000
+Mombasa   1213      0.0289      0.0289               0.0000     1.0                0.0000
+Malindi    220      0.0409      0.0409               0.0000     1.0                0.0000
+Naivasha   266      0.0301      0.0301               0.0000     1.0                0.0000
+Nyeri      400      0.0200      0.0200               0.0000     1.0                0.0000
+======================================================================
+DONE. 24 charts and summary files saved to: charts
+======================================================================

@@ -1,0 +1,15 @@
+feature,test,effect_size,p_value
+distance_from_home_km,Mann-Whitney U (effect = |P(fraud>legit) - 0.5| x 2),0.9921193367346939,0.0
+amount,Mann-Whitney U (effect = |P(fraud>legit) - 0.5| x 2),0.8377424081632654,0.0
+location,chi-square / Cramer's V,0.37287979256465353,0.0
+is_international,chi-square / Cramer's V,0.37051681645227474,0.0
+failed_auth_attempts,Mann-Whitney U (effect = |P(fraud>legit) - 0.5| x 2),0.3653365969387754,0.0
+tx_count_last_24h,Mann-Whitney U (effect = |P(fraud>legit) - 0.5| x 2),0.3099905204081632,3.7687998292444264e-194
+merchant_category,chi-square / Cramer's V,0.2824506388406983,0.0
+is_new_device,chi-square / Cramer's V,0.15116724353690134,0.0
+transaction_type,chi-square / Cramer's V,0.14907703474888734,0.0
+channel,chi-square / Cramer's V,0.14677020186110046,0.0
+card_present,chi-square / Cramer's V,0.01390089081170458,1.1034130937826104e-05
+avg_customer_amount,Mann-Whitney U (effect = |P(fraud>legit) - 0.5| x 2),0.010023908163265371,0.441990659116424
+account_age_days,Mann-Whitney U (effect = |P(fraud>legit) - 0.5| x 2),0.007820112244897981,0.5414069021779242
+device_type,chi-square / Cramer's V,0.0077239794322587155,0.30954273063224236

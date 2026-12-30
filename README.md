@@ -150,7 +150,7 @@ An end-to-end Python pipeline for **retail-banking fraud detection, leak-free be
 ## Getting Started
 
     # 1. Clone the repository
-    git clone https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
+    git clone https://github.com/samue-prog/Fraud-Analytics-ML-Pipeline.git
     cd YOUR_REPO_NAME
 
     # 2. Install dependencies

@@ -1,0 +1,20 @@
+location_name,region,country,is_international_hub
+Nairobi,Nairobi Metro,Kenya,0
+Mombasa,Coast,Kenya,0
+Kisumu,Nyanza,Kenya,0
+Nakuru,Rift Valley,Kenya,0
+Eldoret,Rift Valley,Kenya,0
+Thika,Central,Kenya,0
+Nyeri,Central,Kenya,0
+Machakos,Eastern,Kenya,0
+Naivasha,Rift Valley,Kenya,0
+Malindi,Coast,Kenya,0
+Garissa,North Eastern,Kenya,0
+Kitale,Rift Valley,Kenya,0
+London,Europe,International,1
+Dubai,Middle East,International,1
+Johannesburg,Southern Africa,International,1
+Lagos,West Africa,International,1
+New York,North America,International,1
+Mumbai,South Asia,International,1
+Kampala,East Africa,International,1
