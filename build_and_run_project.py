@@ -699,7 +699,7 @@ def run_explainability(res: dict) -> None:
 
     top = imp.head(15).iloc[::-1]
     fig, ax = plt.subplots(figsize=(8, 6))
-    ax.barh(top["feature"], top["importance"], xerr=top["std"], color=C_LEGIT)
+    ax.barh(top["feature"], top["importance"], xerr=np.maximum(0.0, top["std"]), color=C_LEGIT)
     ax.set_xlabel("Drop in PR-AUC when feature is shuffled")
     ax.set_title("Permutation importance (top 15, test set)", fontweight="bold")
     save_fig("21_permutation_importance")
