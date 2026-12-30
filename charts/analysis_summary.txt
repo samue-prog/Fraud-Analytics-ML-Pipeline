@@ -105,5 +105,5 @@ Malindi    220      0.0409      0.0409               0.0000     1.0             
 Naivasha   266      0.0301      0.0301               0.0000     1.0                0.0000
 Nyeri      400      0.0200      0.0200               0.0000     1.0                0.0000
 ======================================================================
-DONE. 24 charts and summary files saved to: charts
+DONE. 24 charts and summary files saved to: /workspaces/Fraud-Analytics-ML-Pipeline/charts
 ======================================================================

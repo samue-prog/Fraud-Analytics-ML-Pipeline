@@ -2,6 +2,9 @@ from __future__ import annotations
 
 from pathlib import Path
 import subprocess
+import matplotlib.image as mpimg
+import matplotlib.pyplot as plt
+from matplotlib.backends.backend_pdf import PdfPages
 import nbformat as nbf
 import pandas as pd
 
@@ -51,8 +54,9 @@ from sklearn.preprocessing import OneHotEncoder, StandardScaler
 
 warnings.filterwarnings("ignore")
 
-DATA_DIR = Path(".")
-CHART_DIR = DATA_DIR / "charts"
+ROOT_DIR = Path("..").resolve() if Path.cwd().name == "notebooks" else Path(".").resolve()
+DATA_DIR = ROOT_DIR / "data"
+CHART_DIR = ROOT_DIR / "charts"
 SEED = 42
 TRAIN_END = "2026-09-01"
 ALERT_RATES = [0.01, 0.026, 0.05]
@@ -78,9 +82,8 @@ def log(msg: str = "") -> None:
     SUMMARY_LINES.append(msg)
 
 def prepare_chart_dir() -> None:
-    global CHART_DIR
     CHART_DIR.mkdir(parents=True, exist_ok=True)
-    print(f"Charts will be saved to: {CHART_DIR.resolve()}")
+    print(f"Charts will be saved to: {CHART_DIR}")
 
 def save_fig(name: str) -> None:
     global CHART_COUNT
@@ -797,15 +800,24 @@ log("=" * 70)
 """)
 
 nb["cells"] = cells
-nbf.write(nb, "fraud_analysis_notebook.ipynb")
-print("Wrote fraud_analysis_notebook.ipynb; executing...")
+Path("notebooks").mkdir(parents=True, exist_ok=True)
+nbf.write(nb, "notebooks/fraud_analysis_notebook.ipynb")
+print("Wrote notebooks/fraud_analysis_notebook.ipynb; executing...")
 
 subprocess.run(
-    ["jupyter", "nbconvert", "--to", "notebook", "--execute", "--inplace", "--ExecutePreprocessor.timeout=300", "fraud_analysis_notebook.ipynb"],
+    ["jupyter", "nbconvert", "--to", "notebook", "--execute", "--inplace", "--ExecutePreprocessor.timeout=300", "notebooks/fraud_analysis_notebook.ipynb"],
     check=True,
 )
 
-# Build Excel risk-scoring workbook from generated outputs
+# Export HTML report into docs/
+Path("docs").mkdir(parents=True, exist_ok=True)
+subprocess.run(
+    ["jupyter", "nbconvert", "--to", "html", "--output-dir", "docs", "notebooks/fraud_analysis_notebook.ipynb"],
+    check=True,
+)
+
+# Export Excel risk-scoring workbook into excel/
+Path("excel").mkdir(parents=True, exist_ok=True)
 with pd.ExcelWriter("excel/fraud_risk_scoring_workbook.xlsx", engine="openpyxl") as writer:
     pd.read_csv("charts/model_metrics.csv").to_excel(writer, sheet_name="Model_Metrics", index=False)
     pd.read_csv("charts/top_alerts_with_reason_codes.csv").to_excel(writer, sheet_name="Top_Alerts_STR", index=False)
@@ -813,4 +825,33 @@ with pd.ExcelWriter("excel/fraud_risk_scoring_workbook.xlsx", engine="openpyxl")
     pd.read_csv("charts/fairness_by_location.csv").to_excel(writer, sheet_name="Fairness_Audit", index=False)
     pd.read_csv("charts/stat_tests_summary.csv").to_excel(writer, sheet_name="Stat_Tests", index=False)
 
-print("Built excel/fraud_risk_scoring_workbook.xlsx")
+# Export Case Study summary PDF into docs/ using key generated charts
+key_charts = [
+    ("Step 1 · Data Hygiene: Cleaning Messy Banking Extracts", "charts/02_data_cleaning_before_after.png"),
+    ("Step 2 · Exploratory Insights: Channel Risk & Costliest Typologies", "charts/01_fraud_rate_by_channel.png"),
+    ("Step 2 · Fraud Count vs. Value by Typology", "charts/11_typology_count_vs_value.png"),
+    ("Step 3 · Out-of-Time ML: ROC & Precision-Recall Curves", "charts/14_roc_pr_curves.png"),
+    ("Step 4 · Decision Economics: KES Cost-Optimal Threshold", "charts/18_cost_curve_threshold.png"),
+    ("Step 4 · Confusion Matrix at Cost-Optimal Threshold", "charts/19_confusion_matrix.png"),
+    ("Step 5 · Explainability: Permutation Importance", "charts/21_permutation_importance.png"),
+    ("Step 6 · Audit & Fairness: Typology Recall & Location FPR", "charts/24_fairness_by_location.png"),
+]
+with PdfPages("docs/Fraud_Analytics_Case_Study.pdf") as pdf:
+    fig, ax = plt.subplots(figsize=(11, 6.5))
+    ax.axis("off")
+    ax.text(0.05, 0.78, "Fraud Detection & Transaction Monitoring Analytics", fontsize=22, fontweight="bold", color="#1B2A4A")
+    ax.text(0.05, 0.67, "Kenyan Retail Banking | Synthetic Data | End-to-End Python Pipeline", fontsize=13, color="#4C78A8")
+    ax.text(0.05, 0.48, "Built under CBK Prudential Guidelines, POCAMLA, FRC STR & KDPA (2019) Section 35\n100,000 synthetic KES transactions | 24 charts | Calibrated HistGB | Cost-optimal thresholding", fontsize=11, color="#333333")
+    ax.text(0.05, 0.18, "Author: Moturi Samwel Mauti, CFE | Nairobi, Kenya", fontsize=11, fontweight="bold", color="#1B2A4A")
+    pdf.savefig(fig, bbox_inches="tight")
+    plt.close(fig)
+
+    for title, path in key_charts:
+        fig, ax = plt.subplots(figsize=(11, 6.5))
+        ax.imshow(mpimg.imread(path))
+        ax.axis("off")
+        ax.set_title(title, fontsize=14, fontweight="bold", pad=12, color="#1B2A4A")
+        pdf.savefig(fig, bbox_inches="tight")
+        plt.close(fig)
+
+print("All artifacts generated in charts/, docs/, excel/, notebooks/, powerbi/, data/.")

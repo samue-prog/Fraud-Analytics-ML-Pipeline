@@ -5,8 +5,9 @@ import numpy as np
 import pandas as pd
 
 SEED = 42
-OUT_DIR = Path(".")
-PBI_DIR = OUT_DIR / "powerbi"
+OUT_DIR = Path("data")
+OUT_DIR.mkdir(parents=True, exist_ok=True)
+PBI_DIR = Path("powerbi")
 PBI_DIR.mkdir(parents=True, exist_ok=True)
 
 

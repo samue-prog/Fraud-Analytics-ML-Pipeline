@@ -140,9 +140,7 @@ Retail banks lose millions of KES to card, mobile, and online fraud, yet investi
 
 ## Repository Structure
 
-    ├── generate_fraud_data.py                 # Generates synthetic clean/dirty CSVs & 4-table star schema CSVs
-    ├── fraud_analysis_notebook.ipynb          # End-to-end cleaning, EDA, modelling, explainability & fairness
-    ├── charts/                                # 24 PNG charts + summary CSVs & analysis_summary.txt
+    ├── charts/                                # 24 PNG charts + 8 summary CSVs & analysis_summary.txt
     │   ├── 01_fraud_rate_by_channel.png
     │   ├── ...
     │   ├── 24_fairness_by_location.png
@@ -155,9 +153,13 @@ Retail banks lose millions of KES to card, mobile, and online fraud, yet investi
     │   ├── fairness_by_location.csv
     │   ├── fairness_by_region.csv
     │   └── analysis_summary.txt
-    ├── powerbi/                               # 4-table star schema CSVs & dashboard (MLRO & fraud-ops drift)
-    ├── excel/                                 # Excel risk-scoring & threshold sensitivity workbook
-    ├── docs/                                  # Case study presentation PDF & full notebook export
+    ├── data/                                  # locations_dim.csv (+ generated clean/dirty CSVs)
+    ├── docs/                                  # Fraud_Analytics_Case_Study.pdf & fraud_analysis_notebook.html
+    ├── excel/                                 # fraud_risk_scoring_workbook.xlsx
+    ├── notebooks/                             # fraud_analysis_notebook.ipynb
+    ├── powerbi/                               # 4-table star schema CSVs for MLRO & fraud-ops monitoring
+    ├── src/                                   # generate_fraud_data.py & build_and_run_project.py
+    ├── .gitignore
     ├── requirements.txt
     └── README.md
 
@@ -173,10 +175,10 @@ Retail banks lose millions of KES to card, mobile, and online fraud, yet investi
     pip install -r requirements.txt
 
     # 3. Generate the synthetic datasets & dimension tables (once)
-    python generate_fraud_data.py
+    python src/generate_fraud_data.py
 
-    # 4. Run fraud_analysis_notebook.ipynb top to bottom
-    # (Set DATA_DIR = Path(".") in Cell 1 if running from the repository root)
+    # 4. Run notebooks/fraud_analysis_notebook.ipynb top to bottom
+    # (Paths auto-detect repo root or notebooks/ folder)
 
 ---
 

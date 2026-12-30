@@ -5,3 +5,6 @@ __pycache__/
 Thumbs.db
 transactions_clean.csv
 transactions_dirty.csv
+
+data/transactions_clean.csv
+data/transactions_dirty.csv
